@@ -4,7 +4,7 @@ Update this file whenever the current phase, active feature, or implementation s
 
 ## Current Phase
 
-- Not started
+- Active development
 
 ## Current Goal
 
@@ -12,11 +12,11 @@ Update this file whenever the current phase, active feature, or implementation s
 
 ## Completed
 
-- None yet.
+- 01-design-system.md: shadcn-ui initialized, lucide-react installed, all UI primitives added (Button, Card, Dialog, Input, Tabs, Textarea, ScrollArea), `lib/utils.ts` with `cn()` helper created.
 
 ## In Progress
 
-- 01-design-system.md: Install shadcn-ui, lucide-react, add primitive components.
+- None.
 
 ## Next Up
 
