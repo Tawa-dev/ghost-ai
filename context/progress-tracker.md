@@ -8,11 +8,12 @@ Update this file whenever the current phase, active feature, or implementation s
 
 ## Current Goal
 
-- Implement design system and UI primitive components (01-design-system).
+- Determine next feature specs.
 
 ## Completed
 
 - 01-design-system.md: shadcn-ui initialized, lucide-react installed, all UI primitives added (Button, Card, Dialog, Input, Tabs, Textarea, ScrollArea), `lib/utils.ts` with `cn()` helper created.
+- 02-editor.md: Editor navbar and project sidebar components created.
 
 ## In Progress
 
@@ -20,7 +21,7 @@ Update this file whenever the current phase, active feature, or implementation s
 
 ## Next Up
 
-- Add the next planned feature unit here.
+- Determine next feature specs.
 
 ## Open Questions
 
